@@ -1,0 +1,51 @@
+/* ContactInput.css - Styles for phone number input */
+.contact-input__wrapper {
+  display: flex;
+  gap: 8px;
+  align-items: stretch;
+}
+
+.contact-input__country {
+  position: relative;
+  width: 120px;
+}
+
+.contact-input__country-input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 2px solid #e1e5e9;
+  border-radius: 6px;
+  font-size: 14px;
+  background: white;
+  cursor: pointer;
+}
+
+.contact-input__number {
+  flex: 1;
+  padding: 8px 12px;
+  border: 2px solid #e1e5e9;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.contact-input__number:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.contact-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+}
+
+.contact-option__flag {
+  font-size: 18px;
+}
+
+.contact-option__label {
+  font-size: 14px;
+}

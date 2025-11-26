@@ -1,0 +1,36 @@
+/* SearchAutocomplete.css - Styles for search component */
+.search-autocomplete {
+  position: relative;
+  width: 100%;
+}
+
+.search-autocomplete__input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 2px solid #e1e5e9;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  background: white;
+}
+
+.search-autocomplete__input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.search-option {
+  padding: 12px;
+  border-bottom: 1px solid #f8f9fa;
+}
+
+.search-option__title {
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.search-option__description {
+  font-size: 12px;
+  color: #6c757d;
+}

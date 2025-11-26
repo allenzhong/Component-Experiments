@@ -1,0 +1,49 @@
+/* Select.css - Styles for the Select component */
+.select {
+  position: relative;
+  width: 100%;
+}
+
+.select[data-disabled="true"] {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.select__input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.select__input {
+  width: 100%;
+  padding: 8px 35px 8px 12px;
+  border: 2px solid #e1e5e9;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  background: white;
+  cursor: pointer;
+}
+
+.select__input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.select__toggle {
+  position: absolute;
+  right: 8px;
+  background: none;
+  border: none;
+  font-size: 12px;
+  color: #6c757d;
+  cursor: pointer;
+  padding: 4px;
+  transition: transform 0.2s ease;
+}
+
+.select__toggle:hover {
+  color: #495057;
+}
